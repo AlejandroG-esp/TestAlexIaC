@@ -33,4 +33,3 @@ jobs:
         run: |
           set +e	# Necesario para evitar que falle si encuentra vulnerabilidades en el código
           snyk iac test --report --org="$SNYK_ORG" --target-name="test" || true
-# Bloque encargado de asegurarse que no falle si aparecen vulnerabilidades en el código
